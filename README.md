@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋 I'm Mohammad Reza Eshghi
 
-<!--
-**mohammadreza-eshghi/mohammadreza-eshghi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer specialized in React & TypeScript  
+Passionate about building clean, scalable and user-friendly web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+- React.js
+- TypeScript
+- JavaScript (ES6+)
+- Node.js
+- Express.js
+- MongoDB
+- Tailwind CSS
+- Shadcn/UI
+
+---
+
+## 📌 About Me
+
+- 1+ year of hands-on experience
+- Experience integrating RESTful APIs
+- Focused on clean architecture & reusable components
+- Interested in growing as a Frontend Engineer
+
+---
+
+## 📫 Contact
+
+- 📧 mohammadreza.eshghi.2002@gmail.com
+- 💼 LinkedIn
